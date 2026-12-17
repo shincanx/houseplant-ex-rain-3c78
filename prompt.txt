@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Houseplant Complaint]
+Builder, JANGAN bundle/submit. Slug: u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d. Verifikasi `node ~/workspace/makefun/makefun-api.mjs GET` competition/requirements/entry-fee/quota(entries_made 0; berbayar/sosial/bukan craft→stop lapor)/leaderboard zona bayar+klaster, brief juri+gate.
+6+ draf sudut berbeda, rank-drafts.py, pilih terkuat+paling beda klaster, craft detail/twist/relatable/tanpa klise.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/houseplant2-e1-<rand4>-kitdl, init ~/workspace/makefun/houseplant2-e1-<rand4>. Flag→karantina rebuild nol.
+main.py stdlib entry.txt exact di $MAKEFUN_OUTPUT_DIR (image bila rules via PNG __file__). Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug ter-link bounty, prompt.txt, repo baru shincanx/<unik>, gh-flow push/about/verify, guard PASS.
+Handoff: judul, teks+karakter, workdir, kitdir, repo, commit, ranking, zona, quota, guard, karantina.
